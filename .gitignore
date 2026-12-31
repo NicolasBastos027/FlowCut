@@ -1,0 +1,15 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.dll
+*.exe
+*.pdb
+
+# Local audio and temporary files
+*.mp3
+*.wav
+*.tmp
+*.log
